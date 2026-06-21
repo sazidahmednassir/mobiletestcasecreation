@@ -1,0 +1,1 @@
+  mCurrentFocus=Window{bbbfd73 u0 com.ojii.subscription/com.ojii.subscription.MainActivity}

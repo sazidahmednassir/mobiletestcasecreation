@@ -1,0 +1,61 @@
+Applications Memory Usage (in Kilobytes):
+Uptime: 148323664 Realtime: 1601309269
+
+** MEMINFO in pid 7385 [com.ojii.subscription] **
+                   Pss  Private  Private  SwapPss      Rss     Heap     Heap     Heap
+                 Total    Dirty    Clean    Dirty    Total     Size    Alloc     Free
+                ------   ------   ------   ------   ------   ------   ------   ------
+  Native Heap    17224    16008     1196    10567    18292    47668    19796    24006
+  Dalvik Heap     5864     4980      864     1351     6912    12027     3835     8192
+ Dalvik Other     1795     1420      320      693     2380                           
+        Stack      632      544       88      600      636                           
+       Ashmem       23        0        0        0     1468                           
+      Gfx dev      220      220        0        0      224                           
+    Other dev      187        4       16        0      940                           
+     .so mmap     5174      108     1532      150    54424                           
+    .jar mmap     1363        0       64        0    48792                           
+    .apk mmap    18255        8    16268      132    34912                           
+    .ttf mmap    10778        0    10296        0    18640                           
+    .dex mmap     4404        0     4388        4     5172                           
+    .oat mmap      344        0        0        0    13176                           
+    .art mmap     1070      424      200      565    18040                           
+   Other mmap     4735        8     4696        0     6296                           
+    GL mtrack      576      576        0        0      576                           
+      Unknown    16916    16348      552    15079    17420                           
+        TOTAL   118701    40648    40480    29141   248300    59695    23631    32198
+ 
+ App Summary
+                       Pss(KB)                        Rss(KB)
+                        ------                         ------
+           Java Heap:     5604                          24952
+         Native Heap:    16008                          18292
+                Code:    32668                         175240
+               Stack:      544                            636
+            Graphics:      796                            800
+       Private Other:    25508
+              System:    37573
+             Unknown:                                   28380
+ 
+           TOTAL PSS:   118701            TOTAL RSS:   248300       TOTAL SWAP PSS:    29141
+ 
+ Objects
+               Views:        7         ViewRootImpl:        1
+         AppContexts:       14           Activities:        1
+              Assets:       65        AssetManagers:        0
+       Local Binders:       41        Proxy Binders:       98
+       Parcel memory:       18         Parcel count:       78
+    Death Recipients:        4             WebViews:        0
+ 
+ SQL
+         MEMORY_USED:      229
+  PAGECACHE_OVERFLOW:       84          MALLOC_SIZE:       46
+ 
+ DATABASES
+      pgsz     dbsz   Lookaside(b) cache hits cache misses cache size  Dbname
+PER CONNECTION STATS
+         4       16            102    82    24     9  /data/user/0/com.ojii.subscription/files/libCachedImageData.db
+         4       56            122    56    63    17  /data/user/0/com.ojii.subscription/databases/com.google.android.datatransport.events
+POOL STATS
+     cache hits  cache misses    cache size  Dbname
+             82            25           107  /data/user/0/com.ojii.subscription/files/libCachedImageData.db
+             56            64           120  /data/user/0/com.ojii.subscription/databases/com.google.android.datatransport.events

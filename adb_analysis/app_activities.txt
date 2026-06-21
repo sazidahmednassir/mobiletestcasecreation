@@ -1,0 +1,4 @@
+Activity Resolver Table:
+        f8e0226 com.ojii.subscription/.MainActivity filter a71d414
+        f8e0226 com.ojii.subscription/.MainActivity filter c8d94bd
+        f8e0226 com.ojii.subscription/.MainActivity filter 382ae67

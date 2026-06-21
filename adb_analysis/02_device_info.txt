@@ -1,0 +1,10 @@
+=== Device Model ===
+23129RAA4G
+=== Android Version ===
+15
+=== SDK Version ===
+35
+=== Screen Resolution ===
+Physical size: 1080x2400
+=== Screen Density ===
+Physical density: 440
